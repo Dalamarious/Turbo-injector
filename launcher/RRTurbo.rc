@@ -1,0 +1,34 @@
+1 ICON "RRTurbo.ico"
+1 24 "RRTurbo.manifest"
+2 RCDATA "marble.jpg"
+
+#include <windows.h>
+#include "../shared/version.h"
+1 VERSIONINFO
+FILEVERSION TURBO_VERSION_NUM
+PRODUCTVERSION TURBO_VERSION_NUM
+FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+FILEFLAGS 0
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+FILESUBTYPE VFT2_UNKNOWN
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", TURBO_PUBLISHER
+      VALUE "FileDescription", "RR Turbo launcher"
+      VALUE "FileVersion", TURBO_VERSION_STR
+      VALUE "InternalName", "RRTurbo"
+      VALUE "LegalCopyright", TURBO_COPYRIGHT
+      VALUE "OriginalFilename", "RRTurbo.exe"
+      VALUE "ProductName", TURBO_PRODUCT
+      VALUE "ProductVersion", TURBO_VERSION_STR
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0409, 0x04B0
+  END
+END

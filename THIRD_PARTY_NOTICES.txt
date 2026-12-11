@@ -1,0 +1,6 @@
+Third-party code in the RR Turbo launcher
+=========================================
+
+miniz (deflate, used by the crash reporter to compress reports)
+  Source: launcher/third_party/miniz/miniz.c, miniz.h
+  Licence: MIT, full text in launcher/third_party/miniz/LICENSE

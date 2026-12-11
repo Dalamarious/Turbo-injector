@@ -1,0 +1,6 @@
+# The launcher must build byte-identical on every PC (README: "Check a release against this source"), so the sources
+# are always checked out with CRLF line endings, whatever the local git settings.
+* text=auto eol=crlf
+*.ico binary
+*.jpg binary
+*.png binary

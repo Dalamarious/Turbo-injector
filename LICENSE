@@ -1,0 +1,21 @@
+RR Turbo launcher - review-only licence
+Copyright (C) 2026 Tarnholm. All rights reserved.
+
+This source code is published so that anyone can check what RRTurbo.exe does on a PC. It is not open source.
+
+You may:
+- read it, and keep a copy for that purpose;
+- analyse it, by hand or with tools, including for an antivirus or security product;
+- publish what you find, and quote short parts of the code to explain it.
+
+Without written permission from the copyright holder, you may not:
+- compile it or run the result;
+- change it, or make other software from it;
+- redistribute it, or publish copies of it.
+
+Running the official RRTurbo.exe releases is not affected by this licence. Files under launcher/third_party keep their
+own licences (see THIRD_PARTY_NOTICES.txt). Nothing here limits rights you have by law, or the rights GitHub's Terms of
+Service give its users to view and fork a public repository on GitHub.
+
+The code comes as is, without any warranty. As far as the law allows, the copyright holder is not liable for any
+damages arising from it.

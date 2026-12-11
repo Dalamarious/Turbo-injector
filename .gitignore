@@ -1,0 +1,7 @@
+# build outputs
+launcher/RRTurbo.exe
+launcher/Speedo.exe
+launcher/RRTurbo.res
+*.obj
+*.pdb
+__pycache__/
